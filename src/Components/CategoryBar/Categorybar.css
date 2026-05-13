@@ -1,0 +1,32 @@
+/* .CategoryBar{
+    height:auto;
+    display:flex;
+    flex-direction:coloumn;
+    align-items: center;
+} */
+
+.CategoryBar {
+  display: flex;
+  flex-direction: column;   
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.categoryBar-Img{
+    width:60px;
+      height: auto;
+}
+.CategoryBar:hover .categoryBar-Img img {
+  transform: scale(1.1);   /* zoom effect */
+}
+.categoryBar-Img >img{
+  width:100%;
+   transition: transform 0.3s ease;  
+}
+.CategoryBar-name{
+     margin-top: 8px;
+    width:100%;
+    font-size:13px;
+    font-weight:500px;
+    padding:4px 0;
+}
